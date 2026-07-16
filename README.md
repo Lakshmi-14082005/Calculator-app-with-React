@@ -7,9 +7,15 @@ It was bootstrapped with [Create React App](https://github.com/facebook/create-r
 
 ## 🚀 Demo & Deployment
 
-- 🎥 **Demo Video:** [Demo Video Link](https://your-demo-video-link)
-- 🌐 **Live App:** [Deployed App](https://your-deployed-link)
-- 💻 **Source Code:** [GitHub Repository](https://your-github-link)
+- 🎥 **Demo Video:** [Demo Video Link](
+
+https://github.com/user-attachments/assets/ad85ab58-cbde-4702-815f-58c67d40d819
+
+)
+- 🌐 **Live App:** [Deployed App](http://localhost:3000
+
+)
+- 💻 **Source Code:** [GitHub Repository](https://github.com/Lakshmi-14082005/Calculator-App-with-React.git)
 
 ---
 
