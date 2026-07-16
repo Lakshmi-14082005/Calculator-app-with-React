@@ -1,0 +1,28 @@
+.grid-text-center {
+
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: space-between;
+}
+
+.form-control {
+   text-align: right;
+   padding: 10px 30px;
+
+}
+
+.rows button {
+   margin: 10px;
+   padding: 10px 20px;
+}
+
+#backSpace {
+   padding: 10px 25px;
+   margin-left: 20px;
+}
+
+#clear {
+   padding: 10px 30px;
+   margin-left: 20px;
+}
